@@ -5,7 +5,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const LINE =
-  "Don't long 10x BTC at $69,000: it wicks to $61,200 within the hour, your $800 evaporates, and rent is due Tuesday.";
+  "Don't long 10x BTC at $69,000: you're liquidated at $62,100 within the hour, before it wicks to $61,200 — and rent is due Tuesday.";
 
 // Gate: the entry must be 1-280 UTF-8 characters, not only whitespace.
 // Fail loudly instead of writing an entry the scorer would refuse.
